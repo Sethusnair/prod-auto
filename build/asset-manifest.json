@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/prod-auto/static/css/main.0d4a7c25.css",
+    "main.js": "/prod-auto/static/js/main.98efca97.js",
+    "static/media/Ford.jpg": "/prod-auto/static/media/Ford.b0b208e239acd1b1376c.jpg",
+    "static/media/GM.jpg": "/prod-auto/static/media/GM.a63266c0fff00388ac8e.jpg",
+    "static/media/Chrysler.png": "/prod-auto/static/media/Chrysler.67b39de264e8608a7825.png",
+    "index.html": "/prod-auto/index.html",
+    "main.0d4a7c25.css.map": "/prod-auto/static/css/main.0d4a7c25.css.map",
+    "main.98efca97.js.map": "/prod-auto/static/js/main.98efca97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0d4a7c25.css",
+    "static/js/main.98efca97.js"
+  ]
+}
